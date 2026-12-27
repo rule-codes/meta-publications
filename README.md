@@ -1,5 +1,7 @@
 # meta-publications
 
+Not affiliated with or endorsed by Meta.
+
 Use this package when you write a package for a Meta platform API and need the shared Meta namespace to put it in.
 
 Class: standard.
